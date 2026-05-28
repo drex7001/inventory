@@ -1,0 +1,19 @@
+[package]
+name = "inventory-test-support"
+version = "0.1.0"
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+authors.workspace = true
+
+[dependencies]
+inventory-core = { workspace = true }
+inventory-db = { workspace = true }
+testcontainers = { workspace = true }
+testcontainers-modules = { workspace = true }
+tokio = { workspace = true }
+sqlx = { workspace = true }
+uuid = { workspace = true }
+time = { workspace = true }
+proptest = { workspace = true }
+anyhow = { workspace = true }

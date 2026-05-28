@@ -1,0 +1,25 @@
+[package]
+name = "inventory-integration-tests"
+version = "0.1.0"
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+authors.workspace = true
+publish = false
+
+[dependencies]
+inventory-core = { workspace = true }
+inventory-db = { workspace = true }
+inventory-api = { workspace = true }
+inventory-test-support = { workspace = true }
+tokio = { workspace = true }
+sqlx = { workspace = true }
+uuid = { workspace = true }
+time = { workspace = true }
+serde_json = { workspace = true }
+anyhow = { workspace = true }
+proptest = { workspace = true }
+
+[[test]]
+name = "smoke"
+path = "tests/smoke.rs"
