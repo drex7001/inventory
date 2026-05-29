@@ -7,6 +7,10 @@
 <a href="https://packagist.org/packages/laravel/framework"><img src="https://img.shields.io/packagist/l/laravel/framework" alt="License"></a>
 </p>
 
+## TES Inventory
+
+The M001 inventory API is documented in [docs/inventory-api.md](docs/inventory-api.md). It adds tenant-scoped internal APIs for stock ledger writes, current balances, ledger history, legacy snapshot parity, and replay verification.
+
 ## About Laravel
 
 Laravel is a web application framework with expressive, elegant syntax. We believe development must be an enjoyable and creative experience to be truly fulfilling. Laravel takes the pain out of development by easing common tasks used in many web projects, such as:
